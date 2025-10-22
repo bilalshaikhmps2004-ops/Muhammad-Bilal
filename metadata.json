@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Bili - Bilingual Voice Assistant",
+  "description": "A web-based MVP of a bilingual (English & Urdu) voice-controlled assistant that can understand voice commands to perform basic tasks like telling the time, opening simulated applications, and performing web searches.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
